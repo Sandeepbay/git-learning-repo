@@ -13,3 +13,10 @@ Date: September 7, 2025
 - ✅ Created first Git repository
 - ✅ Made first commit
 - 🔄 Learning about tracking changes
+
+## My Learning Goals
+1. Master basic Git commands
+2. Understand branching and merging
+3. Learn collaboration workflows
+4. Practice with real projects
+5. Become confident with version control
