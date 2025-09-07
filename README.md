@@ -8,3 +8,8 @@ Welcome to my first Git repository!
 - Tracking changes
 
 Date: September 7, 2025
+
+## Progress
+- ✅ Created first Git repository
+- ✅ Made first commit
+- 🔄 Learning about tracking changes
