@@ -1,4 +1,4 @@
 # Conflict Demo
 
-This line will be modified locally.
+This line was modified on GitHub remotely!
 End of file.
