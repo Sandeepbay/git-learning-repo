@@ -1,0 +1,4 @@
+# Conflict Demo
+
+This line will be modified locally.
+End of file.
