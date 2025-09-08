@@ -1,4 +1,5 @@
 # Conflict Demo
 
 This line was modified locally on my machine!
+This line was also modified on GitHub remotely!
 End of file.
